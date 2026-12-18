@@ -10,6 +10,15 @@
 <meta name="theme-color" content="#120f0c">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23e3a35f'/><text x='50' y='70' font-size='58' text-anchor='middle'>☕</text></svg>">
 <link rel="stylesheet" href="assets/style.css">
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+ym(115199827, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true});
+window.__ymGoal=function(n){try{if(window.ym)window.ym(115199827,'reachGoal',n);}catch(e){}};
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115199827" style="position:absolute; left:-9999px;" alt=""></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<meta name="yandex-verification" content="df7ef746ac4c7f3d">
 </head>
 <body>
 <header>
@@ -124,6 +133,21 @@
 (function(){
   var b=document.getElementById("menuBtn"),n=document.getElementById("nav");
   if(b){b.addEventListener("click",function(){n.classList.toggle("open")});}
+})();
+</script>
+<!-- Yandex.Metrika goals -->
+<script>
+(function(){
+  document.addEventListener("click", function(e){
+    var a = e.target && e.target.closest ? e.target.closest("a") : null;
+    if(!a) return;
+    var h = (a.getAttribute("href")||"").toLowerCase();
+    if(h.indexOf("tel:")===0) window.__ymGoal&&window.__ymGoal("click_phone");
+    else if(h.indexOf("max.ru")!==-1) window.__ymGoal&&window.__ymGoal("click_max");
+    else if(h.indexOf("t.me")!==-1) window.__ymGoal&&window.__ymGoal("click_telegram");
+    else if(h.indexOf("wa.me")!==-1 || h.indexOf("whatsapp")!==-1) window.__ymGoal&&window.__ymGoal("click_whatsapp");
+    else if((a.getAttribute("onclick")||"").indexOf("print")!==-1) window.__ymGoal&&window.__ymGoal("checklist_print");
+  });
 })();
 </script>
 </body>
