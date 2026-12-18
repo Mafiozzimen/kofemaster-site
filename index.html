@@ -427,7 +427,7 @@
     var problem="Тип: "+document.getElementById("fType").value;
     var comment=document.getElementById("fComment").value.trim();
     if(comment) problem+=". Комментарий: "+comment;
-    problem+=". Источник: сайт kofemaster.pro";
+    problem+=". Источник: сайт kofe.msk.ru";
     btn.disabled=true;btn.textContent="Отправляем…";
     fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:name,phone:phone,machine:machine,problem:problem,page:location.href})})
     .then(function(r){return r.json();}).then(function(d){
