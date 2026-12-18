@@ -440,7 +440,7 @@ window.__ymGoal=function(n){try{if(window.ym)window.ym(115199827,'reachGoal',n);
     btn.disabled=true;btn.textContent="Отправляем…";
     fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:name,phone:phone,machine:machine,problem:problem,page:location.href})})
     .then(function(r){return r.json();}).then(function(d){
-      if(d&&d.ok){form.reset();msg.className="form-msg ok";msg.textContent="Заявка принята! Мастер перезвонит в течение 15 минут (9:00–21:00). Срочно — звоните: +7 905 707-35-77.";}
+      if(d&&d.ok){if(window.__ymGoal)window.__ymGoal('form_submit');form.reset();msg.className="form-msg ok";msg.textContent="Заявка принята! Мастер перезвонит в течение 15 минут (9:00–21:00). Срочно — звоните: +7 905 707-35-77.";}
       else{msg.className="form-msg err";msg.textContent="Не получилось отправить. Позвоните: +7 905 707-35-77.";}
     }).catch(function(){msg.className="form-msg err";msg.textContent="Нет связи с сервером. Позвоните: +7 905 707-35-77.";})
     .finally(function(){btn.disabled=false;btn.textContent="Отправить заявку";});
